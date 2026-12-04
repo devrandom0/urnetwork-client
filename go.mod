@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/docopt/docopt-go v0.0.0-20180111231733-ee0de3bc6815
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/miekg/dns v1.1.74
 	github.com/songgao/water v0.0.0-20200317203138-2b4b6d7c09d8
 	github.com/urnetwork/connect v0.0.0-20261101043943-b77a6871a364
