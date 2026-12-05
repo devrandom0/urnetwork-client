@@ -7,7 +7,7 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/miekg/dns v1.1.74
 	github.com/songgao/water v0.0.0-20200317203138-2b4b6d7c09d8
-	github.com/urnetwork/connect v0.0.0-20261101043943-b77a6871a364
+	github.com/urnetwork/connect 4841a3f2ce7a
 	gopkg.in/yaml.v3 v3.0.1
 )
 
