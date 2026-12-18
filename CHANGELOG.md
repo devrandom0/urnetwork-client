@@ -1,3 +1,5 @@
+## [4.0.7](https://github.com/devrandom0/urnetwork-client/compare/v4.0.6...v4.0.7) (2026-12-18)
+
 ## [4.0.6](https://github.com/devrandom0/urnetwork-client/compare/v4.0.5...v4.0.6) (2026-12-04)
 
 ## [4.0.5](https://github.com/devrandom0/urnetwork-client/compare/v4.0.4...v4.0.5) (2026-11-01)
