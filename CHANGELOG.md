@@ -1,3 +1,9 @@
+## [4.0.8](https://github.com/devrandom0/urnetwork-client/compare/v4.0.7...v4.0.8) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** pin connect properly and replace its quic-go fork ([#137](https://github.com/devrandom0/urnetwork-client/issues/137)) ([1a78e98](https://github.com/devrandom0/urnetwork-client/commit/1a78e9807d143bb5009f34f0dff9f5c3cbf3b0d0))
+
 ## [4.0.7](https://github.com/devrandom0/urnetwork-client/compare/v4.0.6...v4.0.7) (2026-12-18)
 
 ## [4.0.6](https://github.com/devrandom0/urnetwork-client/compare/v4.0.5...v4.0.6) (2026-12-04)
