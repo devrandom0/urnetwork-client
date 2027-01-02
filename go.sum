@@ -71,8 +71,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/theodorsm/covert-dtls v1.5.1 h1:qTp59YIwGpY4eDJbR237R1MAahWLZNryDNknFRGR0FU=
 github.com/theodorsm/covert-dtls v1.5.1/go.mod h1:MTb9IO4aqSxrcrh569UGO4PlC1Yel37M440z+gcm13E=
-github.com/urnetwork/connect v0.0.0-20261228210740-d4ba9fe5b1ab h1:QMvNtkOrkrr4a/6kE/9CDZpKHPOvXXim4PGT+QbS0y8=
-github.com/urnetwork/connect v0.0.0-20261228210740-d4ba9fe5b1ab/go.mod h1:LlKKON8i7K5mNhIRJOIXmkK9hVcEXilMRHFn3pZ0o4E=
+github.com/urnetwork/connect v0.0.0-20270101002434-ce39ad22c2d0 h1:yNjkmfbio8ShLdmnH5yHrD8xT3jifyUkyBCLefQbdBY=
+github.com/urnetwork/connect v0.0.0-20270101002434-ce39ad22c2d0/go.mod h1:LlKKON8i7K5mNhIRJOIXmkK9hVcEXilMRHFn3pZ0o4E=
 github.com/urnetwork/glog v1.2.9 h1:T1GwVZ91FyZvfGPCIAG3KkeVNJViS/oJhi1aCCxPPY8=
 github.com/urnetwork/glog v1.2.9/go.mod h1:MijG6ltedvutOUlWzst3mYwyRnrct9dqoThPOoN0qp0=
 github.com/urnetwork/quic-go v0.0.0-20261226080830-1b15d05629cd h1:Jd5nLOAs/8KNGv5lpSGn6rLV17WUEFlMLWSOFfehyds=
